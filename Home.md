@@ -1,7 +1,7 @@
 # Experiments on Information Extraction in OCR
 
 ## Based on Rules
-Aset of general rules for Information Extraction out of forms is designed and implemented independently.  
+A set of general rules for Information Extraction out of forms is designed and implemented independently.  
 The accuracy rate of key-value pairs on more than 100 customs declaration invoices reaches 98%. 
 
 ## Based on Neural Network
