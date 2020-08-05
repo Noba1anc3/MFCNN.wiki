@@ -17,9 +17,9 @@ The Pennsylvania State University & Adobe Research
     - paragraph / caption 
   - Pixel-wise segmentation problem
 
-- MFCNN
 To incorporate textual information in a CNN-based architecture, we build a text embedding map and feed it to our MFCN.  
-More specifically, embed each sentence and map the embedding to the corresponding pixels.  
+More specifically, embed each sentence and map the embedding to the corresponding pixels.# 
+- MFCNN
   - Encoder
     - learn a hierarchy of feature representation
   - Decoder
@@ -49,7 +49,7 @@ FCN has several limitations : ignoring small objects and mislabeling large objec
   - mfcnn : dilated convolution block
 
 - Language and Vision
-Several joint learning tasks such as image captioning, visual question answering, and one-shot learning  
+Several joint learning tasks such as image captioning, visual question answering, one-shot learning  
 have demonstrated the significant impact of using textual and visual representations in a joint framework.  
 Our work is unique in that we use textual embedding directly for a segmentation task for the first time,  
 and we show that our approach improves the results of traditional segmentation approaches that only use visual cues.
