@@ -113,3 +113,36 @@ Cleanup strategy for segment masks: refine the segmentation masks
 For documents in PDF format, we obtain a set of bboxes by analyze the PDF (like **PDFMiner**),  
 then refine the segmentation masks by first cal the average class probability for pixels belonging to the bbox,  
 followed by assigning the most likely label to these pixels.  
+
+## Experiments
+Datasets:
+- ICDAR 2015
+- SectLabel
+- DSSE-200
+
+**ICDAR 2015**
+- used in the biennial ICDAR page segmentation competitions 
+- focusing more on appearance-based regions
+- 70 sampled pages from contemporary magazines and technical articles
+
+**SectLabel**
+- 40 academic papers with 347 pages in the field of computer science
+
+**DSSE-200**
+- provides both appearance-based and semantic-based labels
+- 200 pages from magazines and academic papers
+- regions are assigned labels from : figure, table, section, caption, list and paragraph
+
+### Ablation Experiment on Model Architecture
+To find the best "base" architecture to be used in the following experiments.  
+All models are trained from scratch and evaluated on the DSSE-200 dataset
+
+Baseline consists of a feed-forward convolutional network as an encoder,  
+and a decoder implemented by a fully convolutional network.  
+Upsampling is done by bilinear interpolation.  
+
+Add skip connections, replace bilinear upsampling with unpooling and use dilated convolutions.
+
+### Adding Textual Information
+Model5, as our vision-only model, and incorporate a text embedding map via a bridge module.  
+This combined model is fine-tuned on our synthetic documents.
